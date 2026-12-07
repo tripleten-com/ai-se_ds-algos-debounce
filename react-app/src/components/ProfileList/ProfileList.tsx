@@ -1,3 +1,7 @@
+// @refresh reset
+// Remount this component on every save, so the debounced functions stored in
+// useRef are recreated with your latest code instead of keeping the old ones.
+
 import "./ProfileList.css";
 
 const profiles = [
